@@ -1,0 +1,25 @@
+﻿dataset/
+datasets/
+Video Test/
+venv/
+pip/
+__pycache__/
+*.pyc
+
+# Large generated/data files
+*.pth
+*.pt
+*.onnx
+*.zip
+*.mp4
+*.webm
+*.mkv
+*.avi
+*.mov
+
+# Training/output artifacts
+checkpoints/
+checkpoints_V0/
+*.log
+*_lanes.mp4
+lane_detection_*.mp4
